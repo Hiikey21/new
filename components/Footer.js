@@ -135,7 +135,7 @@ const Footer = () => {
 
         <div className="pt-6 border-t border-gray-800 text-center text-gray-400 text-sm">
           <p>
-            &copy; {new Date().getFullYear()} Artisan Collection. All rights reserved. | Designed By Bilal Rafique
+            &copy; {new Date().getFullYear()} Artisan Collection. All rights reserved. | Designed By Moses Williams
             <FontAwesomeIcon
               icon={faHeart}
               className="text-amber-500 mx-1"
